@@ -1,0 +1,5 @@
+{
+  "name": "Nexus HTML Modulator",
+  "description": "A dual-panel web application to interactively edit and control a Three.js HTML scene. Modify scene parameters through a GUI, edit the raw HTML in a modal, and view the live result instantly.",
+  "requestFramePermissions": []
+}
